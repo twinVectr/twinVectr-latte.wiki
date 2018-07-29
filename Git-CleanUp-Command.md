@@ -7,5 +7,5 @@ Steps:
 `[alias]
 cleanup = "!git branch --merged | grep  -v '\\*\\|master\\|develop' | xargs -n 1 git branch -d"`
 
-3.Save using :wq command
+3. Save using :wq command.
 4. In terminal run git cleanup
